@@ -9,8 +9,11 @@
 #   hand, not regenerated: the node's requirements are not installed, so the pip freeze is unchanged. New LOCK_ID.
 # 2026-11-27: depth out of the boot (boot script v3.4): the 2026-11-22 node, models and raw-node hash removed by
 #   hand; every remaining pin is unchanged, so the pins equal lock 2026-11-12-a's. New LOCK_ID.
+# 2026-12-11: snofs_krea_v1_6 (Hugging Face Ashen3/SNOFS, Krea2/) added beside v1_5 for a paired comparison: HF revision
+#   and sha256 from the Hugging Face file headers (X-Repo-Commit, X-Linked-ETag). Added by hand, not regenerated; every
+#   other pin unchanged. New LOCK_ID.
 # Edit by regenerating, not by hand. LOCK_MODE (pod env): off | record (default) | enforce.
-LOCK_ID="2026-11-27-a"
+LOCK_ID="2026-12-11-a"
 COMFYUI_EXPECTED="0.30.0"
 TORCH_EXPECTED="2.10.0+cu128"
 PIP_FREEZE_SHA256_EXPECTED="2340d7921803846033cd9dfcdf3a5cb51f9e9e784e4e532591c0818edf1a0573"
@@ -44,6 +47,7 @@ HF_REVISION[realism_engine_krea2_v3.1.safetensors]="7cc34083e013c0daa918eb4d14b8
 HF_REVISION[seedvr2_ema_7b_fp16.safetensors]="09ced71023636e9bc8cdf9cdecfb2625d1e691e8"
 HF_REVISION[snofs_krea_v1_1.safetensors]="7cc34083e013c0daa918eb4d14b8d041aa8f8109"
 HF_REVISION[snofs_krea_v1_4.safetensors]="7cc34083e013c0daa918eb4d14b8d041aa8f8109"
+HF_REVISION[snofs_krea_v1_6.safetensors]="679f59135c7a0b2496730e9725203fc98782ce27"
 HF_REVISION[wan_2.1_vae.safetensors]="123acf1cc74bccbb9bfff8ac1ee72edc08c2341d"
 
 declare -A MODEL_SHA256
@@ -67,6 +71,7 @@ MODEL_SHA256[seedvr2_ema_7b_fp16.safetensors]="7b8241aa957606ab6cfb66edabc96d432
 MODEL_SHA256[snofs_krea_v1_1.safetensors]="af6f66910ab1c0ec158b83cdd551a6ccfd14d0f2f79ceee7485f42fddac90a65"
 MODEL_SHA256[snofs_krea_v1_4.safetensors]="767888edde83003f14cf930f13f174fe2a7431e252a515ddf04bd93d382a8932"
 MODEL_SHA256[snofs_krea_v1_5.safetensors]="326a1f23ed4f728238d37d5c84b02086871d2a1e4c5c2d9e2b8b17ae17e14d1c"
+MODEL_SHA256[snofs_krea_v1_6.safetensors]="fb6448cadf5293b33b02d650974f6d94280f48315b237198876f0b6a75674f08"
 MODEL_SHA256[ultra_real_krea2_v2.safetensors]="233a8b1df4b3387f9f2bedaa2099d0e14cc946d1105f732de2a8600310b86f07"
 MODEL_SHA256[wan_2.1_vae.safetensors]="2fc39d31359a4b0a64f55876d8ff7fa8d780956ae2cb13463b0223e15148976b"
 

@@ -35,6 +35,7 @@ HF_MODELS[snofs_krea_v1_1.safetensors]="https://huggingface.co/skhaai/airebels/r
 HF_MODELS[krea2_identity_edit_v1_2.safetensors]="https://huggingface.co/conradlocke/krea2-identity-edit/resolve/main/krea2_identity_edit_v1_2.safetensors"
 HF_MODELS[K_excessivecum.safetensors]="https://huggingface.co/skhaai/airebels/resolve/main/models/K_excessivecum.safetensors"
 HF_MODELS[snofs_krea_v1_4.safetensors]="https://huggingface.co/skhaai/airebels/resolve/main/models/snofs_krea_v1_4.safetensors"
+HF_MODELS[snofs_krea_v1_6.safetensors]="https://huggingface.co/Ashen3/SNOFS/resolve/main/Krea2/snofs_krea_v1_6.safetensors"
 HF_MODELS[realism_engine_krea2_v3.1.safetensors]="https://huggingface.co/skhaai/airebels/resolve/main/models/realism_engine_krea2_v3.1.safetensors"
 HF_MODELS[krea2-bloomgirls-realism-step00004000.safetensors]="https://huggingface.co/skhaai/airebels/resolve/main/models/krea2-bloomgirls-realism-step00004000.safetensors"
 HF_MODELS[RealisticSnapshotKrea2.safetensors]="https://huggingface.co/skhaai/airebels/resolve/main/models/RealisticSnapshotKrea2.safetensors"

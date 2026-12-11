@@ -3,6 +3,8 @@
 # RAW-only variant of krea2v2-seedvr2.sh: drops krea2_turbo and museByStableYogi (~24.8 GB)
 # to reduce pod boot download time. Use for testing where only the RAW model is needed.
 #
+# v3.5 - snofs v1.6 beside v1.5 (2026-12-11): one Hugging Face LoRA added to the download queue, for a paired
+#   comparison; lock 2026-12-11-a pins its revision and sha256. Nothing else changed.
 # v3.4 - depth out of the boot (2026-11-27): v3.3's depth node, its two models and the raw-depth node are no
 #   longer fetched (the finish's depth step runs off the pod); every other step is unchanged.
 #
@@ -709,6 +711,7 @@ FINGERPRINT
     "${HF_MODELS[krea2_identity_edit_v1_2.safetensors]}|$MODELS_DIR/loras"
     "${HF_MODELS[K_excessivecum.safetensors]}|$MODELS_DIR/loras"
     "${HF_MODELS[snofs_krea_v1_4.safetensors]}|$MODELS_DIR/loras"
+    "${HF_MODELS[snofs_krea_v1_6.safetensors]}|$MODELS_DIR/loras"
     "${HF_MODELS[realism_engine_krea2_v3.1.safetensors]}|$MODELS_DIR/loras"
     "${HF_MODELS[krea2-bloomgirls-realism-step00004000.safetensors]}|$MODELS_DIR/loras"
     "${HF_MODELS[RealisticSnapshotKrea2.safetensors]}|$MODELS_DIR/loras"
